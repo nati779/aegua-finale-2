@@ -5,8 +5,9 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: '/aegua-finale',
-  assetPrefix: '/aegua-finale/',
+  basePath: '/aegua-finale-2',
+  assetPrefix: '/aegua-finale-2/',
+  trailingSlash: true,
 };
 
 export default nextConfig;
