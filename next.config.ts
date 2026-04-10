@@ -1,9 +1,12 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  experimental: {
-    optimizePackageImports: ["framer-motion", "lucide-react"],
+  output: 'export',
+  images: {
+    unoptimized: true,
   },
+  basePath: '/aegua-finale',
+  assetPrefix: '/aegua-finale/',
 };
 
 export default nextConfig;
